@@ -11,7 +11,7 @@
 
  - I have a keen interest in Software Development  
 
- -  📫 Reach me at *Riddhijsr1273@gmail.com**
+ -  📫 Reach me at *riddhijsr1273@gmail.com**
   
  -  👨‍💻 All of my projects are available at [riddhi1204](https://riddhi1204.github.io)
 
@@ -80,10 +80,10 @@
 
  ## Connect with me  
 <div align="center">
-<a href="https://github.com/Riddhi-kumari" target="_blank">
+<a href="https://github.com/Riddhi1204" target="_blank">
 <img src=https://img.shields.io/badge/github-%2324292e.svg?&style=for-the-badge&logo=github&logoColor=white alt=github style="margin-bottom: 5px;" />
 </a>
-<a href="https://linkedin.com/in/Riddhi-kumari" target="_blank">
+<a href="https://linkedin.com/in/riddhi-kumari-039974383" target="_blank">
 <img src=https://img.shields.io/badge/linkedin-%231E77B5.svg?&style=for-the-badge&logo=linkedin&logoColor=white alt=linkedin style="margin-bottom: 5px;" />
 </a>  
 </div>  
